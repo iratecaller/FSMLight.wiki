@@ -1,6 +1,14 @@
 # FSMLight
 Unobtrusive Finite State Machine 
 
+##NuGet Information
+
+[Nuget Package Page](https://www.nuget.org/packages/FSMLight/)
+
+To install FSMLight, run the following command in the  Package Manager Console: 
+
+     PM>  Install-Package FSMLight 
+
 ##Motivation
 
 Inevitably at some point during a project that handles many states (like a game), we consider using a formal Finite State Automata framework. We search high and low, and all the conventions, extra setup code and retrofitting efforts seem to outweigh the intended benefit. We may find ourselves sticking with our spaghetti bowl and dealing with bugs. <b>Not anymore.</b>
