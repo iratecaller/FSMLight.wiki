@@ -75,7 +75,8 @@ This is intended for games, and client software. The whole point of "Finite Stat
         {
            // do game stuff
            
-           return RUNNING; // notice the Inputs and Outputs contain running? This means that DoStuff() can 'loop'.
+           return RUNNING; // notice the Inputs and Outputs contain RUNNING?
+           //This means that DoStuff() can 'loop'.
            
            // return ERROR;
         }
