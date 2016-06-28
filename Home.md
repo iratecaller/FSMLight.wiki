@@ -106,12 +106,27 @@ Just instantiate the machine and step through it, like this:
         {
         
         }
+        machine.Reset(); // this allows the machine to go back and run the Start state.
 
 That's it!
 
 In the case that a machine has a Stop state (like the end of a complex game sequence), then SingleStep() will return false. It is perfectly OK to omit Stop states. Some machines just run forever, like user input processing.
 
+##API Recap
 
+In case you missed it, the API is exactly 2 methods, 2 attributes, and one (ok 2) special constants.
+
+###Methods
+     bool SingleStep();
+     void Reset();
+
+###Special Constants
+     FINISHED - returned by Stop states that have no Outputs
+     DEFAULT - can be returned by any Stop state or any state that has only 1 Output.
+
+### Attributes 
+     [Inputs(T1,T2,...)]  - Used to specify the Input transitions that lead to a state (method).
+     [Outputs(T1,T2,...)] - Used to specify Output transitions from a state (method)
 
 ##Full  Example
 Here's a complete example that shows how easy it is to get started:
