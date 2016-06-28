@@ -3,13 +3,17 @@ Unobtrusive Finite State Machine
 
 ##Motivation
 
-Inevitably at some point during a project that handles many states (like a game), we consider using a formal Finite State Automata framework. We search high and low, and all the conventions, extra setup code and retrofitting efforts seem to outweigh the intended benefit. We may find ourselves sticking with our spagetti bowl and dealing with bugs. <b>Not anymore.</b>
+Inevitably at some point during a project that handles many states (like a game), we consider using a formal Finite State Automata framework. We search high and low, and all the conventions, extra setup code and retrofitting efforts seem to outweigh the intended benefit. We may find ourselves sticking with our spaghetti bowl and dealing with bugs. <b>Not anymore.</b>
 
 FSMLight was created to address the need to have robust Finite State Automata in games, all the while making it enjoyable to use from the prototype stage. FSMLight does not get in the way or slow you down. Anybody can use it right away and reap some benefit.
 
+##License
+
+It's totally free to use for whatever purpose. This is a very small library which most would consider a 'Helper' library, and that is all. That being said, contributions are welcome, but should a contribution lead to making FSMLight more "fully featured" then, forking the project and going your own way is certainly a great way to proceed. 
+
 ##Background Information
 
-There are many resources around the web on Finite State Automata.  It boils down to programs winding up being in 'States' and moving from state to state via 'transitions' or 'events'.  A state can, in a very typical situation be a method that attempts to read a key from the keyboard. Once a particular key is captured, the program handles the key. Handling the key, so to speak, is another 'state'. "Key Received" is the transiton. Anyways, the web is filled with great examples and explanations. Go have at it.
+There are many resources around the web on Finite State Automata.  It boils down to programs winding up being in 'States' and moving from state to state via 'transitions' or 'events'.  A state can, in a very typical situation be a method that attempts to read a key from the keyboard. Once a particular key is captured, the program handles the key. Handling the key, so to speak, is another 'state'. "Key Received" is the transition. Anyways, the web is filled with great examples and explanations. Go have at it.
 
 The key is to make sure that the program behaves in a predetermined way.  
 
@@ -19,7 +23,7 @@ It isn't. What it 'is' however is the simplest possible approach I can come up w
 
 ##Can't a switch statement do it all?
 
-Of course it can. So can nested switch statements, or nested switches loaded with if-else conditions and method calls. Actually that's a key motivation to use FSA. Use of an unobtrusive Finite State Automata system eliminates much of the cludge and most of the time, makes the mess easier to maintain.  
+Of course it can. So can nested switch statements, or nested switches loaded with if-else conditions and method calls. Actually that's a key motivation to use FSA. Use of an unobtrusive Finite State Automata system eliminates much of the kludge and most of the time, makes the mess easier to maintain.  
 
 
 ##So how unobtrusive is it?
@@ -104,7 +108,7 @@ Just instantiate the machine and step through it, like this:
 
 That's it!
 
-In the case that a machine has a Stop state (like the end of a complex game sequence), then SingleStep() will return false. It is perfectly OK to ommit Stop states. Some machines just run forever, like user input processing.
+In the case that a machine has a Stop state (like the end of a complex game sequence), then SingleStep() will return false. It is perfectly OK to omit Stop states. Some machines just run forever, like user input processing.
 
 
 
