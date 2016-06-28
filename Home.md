@@ -104,7 +104,7 @@ Just instantiate the machine and step through it, like this:
         MyMachine machine = new MyMachine()
         while(machine.SingleStep())
         {
-        
+           // For games, SingleStep() would be called once per Update loop.
         }
         machine.Reset(); // this allows the machine to go back and run the Start state.
 
@@ -114,7 +114,7 @@ In the case that a machine has a Stop state (like the end of a complex game sequ
 
 ##API Recap
 
-In case you missed it, the API is exactly 2 methods, 2 attributes, and one (ok 2) special constants.
+The core API that offers basic functionality is exactly 2 methods, 2 attributes, and one (ok 2) special constants. Play around with the code to discover a few other things like the IsFinished property.
 
 ###Methods
      bool SingleStep();
